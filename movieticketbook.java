@@ -73,7 +73,7 @@ class MovieTicketBookingApp {
         String[][][] bookingDate = new String[Screens][][];
         // storage for tickets
 
-        int ticketCounter = 1;
+        int ticketCounter = 1; // start ticket IDs from 1
         if (theatreFile.exists()) {
 
             try {
